@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Suniye 🥺</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>🥺 Suniye</h1>
+
+<p>
+
+Hehehe... 👉🏻👈🏻
+
+<br><br>
+
+Khana to bas bahana tha...
+
+<br><br>
+
+Asli maqsad to ruthi hui Devi Ji ko manana hai. 🤭
+
+<br><br>
+
+Is tuchh prani ko Devi Ji se maafi chahiye... 🐣❤️
+
+</p>
+
+<div class="buttons">
+
+<a href="page4.html">
+
+<button class="btn">
+🥹 Aage Bol
+</button>
+
+</a>
+
+<button class="btn" id="noBtn" onclick="moveButton()">
+🙂 Nhi Milegi
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+let count = 0;
+
+const btn = document.getElementById("noBtn");
+
+const texts = [
+"🥺 Please Krdo",
+"👉🏻👈🏻 Krdo Na Moon Ji",
+"🥹 Pleaseeeeee",
+"😭 Please Moon Ji Please"
+];
+
+function moveButton(){
+
+if(count < 4){
+
+btn.innerHTML = texts[count];
+
+btn.style.position = "fixed";
+
+btn.style.left = Math.random()*75 + "%";
+
+btn.style.top = Math.random()*75 + "%";
+
+count++;
+
+}else{
+
+btn.style.display = "none";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

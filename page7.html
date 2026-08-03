@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Please Moon Ji 🥺</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>🥺 Please Moon Ji Krdo Na</h1>
+
+<p id="msg">
+
+Hehehe... 👉🏻👈🏻
+
+<br><br>
+
+Itni baar sorry bol diya...
+
+<br><br>
+
+Bas ab is tuchh prani par thodi si daya kar dijiye. 🐣
+
+<br><br>
+
+Message ignore karna aur kisi aur ladki se achhe se baat karna meri hi galti thi. 🥲
+
+<br><br>
+
+Promise karta hu...
+
+Aage se aisi galti karne se pehle
+<b>109 baar sochunga. 👉🏻👈🏻</b>
+
+<br><br>
+
+Please Moon Ji... Maaf kar dijiye. ❤️
+
+</p>
+
+<br>
+
+<div class="buttons">
+
+<a href="page5.html">
+
+<button class="btn">
+❤️ MAAF KIYA
+</button>
+
+</a>
+
+<button class="btn" id="noBtn" onclick="changeMessage()">
+🐣 Abhi Bhi Nhi Milegi
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+let count = 0;
+
+const btn = document.getElementById("noBtn");
+const msg = document.getElementById("msg");
+
+function changeMessage(){
+
+count++;
+
+if(count==1){
+
+msg.innerHTML=`
+🥺 Please Krdo Na Moon Ji...
+
+<br><br>
+
+Ye tuchh prani sach me sharminda hai... 👉🏻👈🏻
+
+`;
+
+}
+
+else if(count==2){
+
+msg.innerHTML=`
+🥹 Pleasessss...
+
+<br><br>
+
+Itna bhi mat sataiye Devi Ji... 🐣❤️
+
+`;
+
+}
+
+else if(count==3){
+
+msg.innerHTML=`
+😭😭 Pleaaaaase 😭😭
+
+<br><br>
+
+Ab to maan jaiye na Moon Ji... 🥺
+
+`;
+
+}
+
+else{
+
+btn.style.display="none";
+return;
+
+}
+
+btn.style.position="fixed";
+btn.style.left=(Math.random()*70)+"%";
+btn.style.top=(Math.random()*70)+"%";
+
+}
+
+</script>
+
+</body>
+
+</html>

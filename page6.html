@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>1000 Sorry 🥺</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>🙏 Devi Ji</h1>
+
+<p id="sorryText"></p>
+
+<br>
+
+<div class="buttons">
+
+<a href="page5.html">
+
+<button class="btn">
+❤️ MAAF KIYA
+</button>
+
+</a>
+
+<a href="page7.html">
+
+<button class="btn">
+🐣 Abhi Bhi Nhi Milegi
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+let text = "";
+
+for(let i = 1; i <= 1000; i++){
+
+    text += "Sorry 🥺 ";
+
+    if(i % 10 === 0){
+        text += "<br>";
+    }
+
+}
+
+document.getElementById("sorryText").innerHTML = text;
+
+</script>
+
+</body>
+
+</html>
